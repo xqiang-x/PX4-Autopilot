@@ -109,3 +109,6 @@ src/systemcmds/topic_listener/listener_generated.cpp
 # colcon
 log/
 keys/
+
+# local CT511 relay endpoint/auth (never commit)
+src/drivers/telemetry/ct511/ct511_secrets.h

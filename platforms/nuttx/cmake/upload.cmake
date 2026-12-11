@@ -61,6 +61,7 @@ if(${CMAKE_HOST_SYSTEM_NAME} STREQUAL "Linux")
 		/dev/serial/by-id/usb-Hex_ProfiCNC*
 		/dev/serial/by-id/usb-UVify*
 		/dev/serial/by-id/usb-ArduPilot*
+		/dev/serial/by-id/usb-Holybro* # Holybro boards incl. bootloader (Pixhawk6C-BL)
 		)
 
 elseif(${CMAKE_HOST_SYSTEM_NAME} STREQUAL "Darwin")
